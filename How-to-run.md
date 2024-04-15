@@ -2,7 +2,7 @@ Running the Plugin needs preparation. It fully automates a repeating process but
 
 # Preparing
 
-You need to have unlocked Heaven on High and prepared a solo "Hoard Farm Run". This means you have gathered **one Pomander of Intuition** and **one Pomander of Intuition**. If you also Pomander of Safety and a Magicite it becomes safer.
+You need to have unlocked Heaven on High and prepared a solo "Hoard Farm Run". This means you have gathered **one Pomander of Intuition** and **one Pomander of Concealment**. If you also Pomander of Safety and a Magicite it becomes safer.
 
 If you're lucky you can gather all these items in Heaven on High 1-10, but you can go up to Heaven on High 11-20 to. Do not go higher since you are not able to reuse the save if you're 31+. Make use of all Pomanders giving you more chests like Fortune or Affluence while preparing the run. Also feel free to use Strength and Steel to make it more easy and faster to clear the set, its not needed for Hoard farming.
 Once you're done your save is either Floor 11 or Floor 21.
